@@ -1,8 +1,12 @@
-# Jarvis Authentication System!
+# 🔐 Jarvis Authentication System!
 
 Welcome to the authentication setup guide for Jarvis AI Assistant.
 
 This guide will help you implement secure user login using Streamlit’s built-in authentication system and an identity provider such as Google.
+
+[![Jarvis Youtube Series](https://github.com/user-attachments/assets/9c33f7d2-485f-4c08-aba7-2476ff8ef1da)](https://youtu.be/Tdh0jLpPawM?si=SYlxUeIp0tLd_2XC)
+
+***
 
 The streamlit-authentication system is used to authorize the user. [Link](https://docs.streamlit.io/develop/concepts/connections/authentication)
 
