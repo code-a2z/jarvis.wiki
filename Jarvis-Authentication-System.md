@@ -62,7 +62,8 @@ server_metadata_url = "https://accounts.google.com/.well-known/openid-configurat
 ![image](https://github.com/user-attachments/assets/ddfe4aa4-1d16-4e73-b0d4-1480edb33492)
 
 9. Add your authorized URL to redirect the user on successful authorization.
-> Don't forget to add your production URL, if using your application in production.
+  > Don't forget to add your production URL, if using your application in production.
+
 ![image](https://github.com/user-attachments/assets/006c25a7-8a1d-43cb-94ce-f6e6cb8c2954)
 
 10. Click on create and save your Client ID & Client Secret or you can download it later.
