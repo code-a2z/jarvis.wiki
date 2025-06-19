@@ -2,4 +2,4 @@
 
 [License](../LICENSE) • [Contact](mailto:avdheshvarshney786@gmail.com) • [Website](https://avdhesh-portfolio.vercel.app/)
 
-_Last updated: 18 June 2025_
+<!--- _Last updated: 19 June 2025_ --->
