@@ -23,6 +23,18 @@ The different pages in streamlit interface are categorized on the basis of their
 
 ***
 
+### `camelToReadable.py` — Helper Module
+
+> Converts the name of the modules from camel case letters to readable format.
+
+```py
+def camelToReadable(camelCaseName):
+  readableName = ''.join([' ' + char if char.isupper() else char for char in camelCaseName]).strip()
+  return readableName.title()
+```
+
+***
+
 ## `getFolder.py` — Helper Module
 
 > Scans a parent directory and lists folders as pages.
